@@ -822,7 +822,7 @@ const LESSONS = {
     quiz:[
       {q:"___ you have a pen I can borrow?",ko:"빌릴 수 있는 펜 있어?",o:["Do","Have","Are"],a:0,e:"일반동사 have 의문문 → Do you have...?"},
       {q:"She ___ got time to meet today.",ko:"그녀는 오늘 만날 시간이 없어.",o:["doesn't","hasn't","isn't"],a:1,e:"have got 부정 → haven't/hasn't got."},
-      {q:"Every morning I ___ a shower before work.",ko:"매일 아침 출근하기 전에 샤워해.",o:["have got","have","am got"],a:1,e:"동작 표현(have a shower) → got 불가."}
+      {q:"Every morning I ___ breakfast before work.",ko:"매일 아침 출근하기 전에 샤워해.",o:["have got","have","am got"],a:1,e:"동작 표현(have a shower) → got 불가."}
     ]
   },
   17:{
@@ -1265,7 +1265,7 @@ const PROTOTYPE = {
         "why": "doesn't가 3인칭 -s를 이미 가져가서 뒤는 원형이에요."
       },
       {
-        "x": "<span class=\"pt-er\">Does</span> she <span class=\"pt-er\">works</span> here?",
+        "x": "Does she <span class=\"pt-er\">works</span> here?",
         "o": "<span class=\"pt-vb\">Does</span> she <span class=\"pt-vb\">work</span> here?",
         "why": "Does 뒤에도 -s 없는 동사원형을 써요."
       },
@@ -1718,7 +1718,7 @@ const PROTOTYPE = {
         "why": "didn't를 썼으면 뒤 동사는 원래 모습(원형)으로 써요."
       },
       {
-        "x": "<span class=\"pt-er\">Did</span> you <span class=\"pt-er\">saw</span> Mina?",
+        "x": "Did you <span class=\"pt-er\">saw</span> Mina?",
         "o": "<span class=\"pt-vb\">Did</span> you <span class=\"pt-vb\">see</span> Mina?",
         "why": "Did가 이미 과거를 보여 주니까 뒤 동사는 원형(see)이에요."
       },
@@ -1802,7 +1802,7 @@ const PROTOTYPE = {
         "row": "함께 쓰는 표현",
         "pos": "<span class=\"pt-vb\">was doing</span> + when + did<span class=\"pt-cell-sub\">배경 + 짧은 사건</span>",
         "neg": "<span class=\"pt-vb\">while</span> + was doing<span class=\"pt-cell-sub\">~하는 동안</span>",
-        "ask": "What <span class=\"pt-vb\">were you doing</span>?<span class=\"pt-cell-sub\">그때 뭐 했어?</span>"
+        "ask": "What <span class=\"pt-vb\">were you doing</span>?<span class=\"pt-cell-sub\">그때 뭐 하고 있었어?</span>"
       }
     ],
     "groups": [
@@ -2394,8 +2394,8 @@ const PROTOTYPE = {
         "why": "might 뒤에는 동사원형이에요."
       },
       {
-        "x": "He might <span class=\"pt-er\">as well</span> leaves now.",
-        "o": "He might <span class=\"pt-vb\">as well leave</span> now.",
+        "x": "He might as well <span class=\"pt-er\">leaves</span> now.",
+        "o": "He might as well <span class=\"pt-vb\">leave</span> now.",
         "why": "might as well 뒤에도 동사원형이에요."
       }
     ],
@@ -3886,7 +3886,7 @@ const PROTOTYPE = {
             "기차가 6시에 도착하기로 돼 있어."
           ],
           [
-            "You <span class=\"pt-vb\">'re not supposed to</span> park here.",
+            "<span class=\"pt-vb\">You're not supposed to</span> park here.",
             "여기 주차하시면 안 돼요."
           ]
         ]
@@ -6279,7 +6279,7 @@ const PROTOTYPE = {
       },
       {
         "x": "I have many <span class=\"pt-er\">informations</span>.",
-        "o": "I have much <span class=\"pt-vb\">information</span>.",
+        "o": "I have <span class=\"pt-vb\">a lot of information</span>.",
         "why": "information은 복수(-s)가 없어요."
       }
     ],
@@ -6372,8 +6372,8 @@ const PROTOTYPE = {
         "why": "have a great time은 관사 a를 꼭 써요."
       },
       {
-        "x": "I'd like <span class=\"pt-er\">a water</span> please.",
-        "o": "I'd like <span class=\"pt-vb\">a glass of water</span> please.",
+        "x": "I'd like <span class=\"pt-er\">a water</span>, please.",
+        "o": "I'd like <span class=\"pt-vb\">a glass of water</span>, please.",
         "why": "물은 보통 glass/bottle 같은 단위와 함께 써요."
       }
     ],
@@ -6463,7 +6463,7 @@ const PROTOTYPE = {
       {
         "x": "I bought <span class=\"pt-er\">new laptop</span>.",
         "o": "I bought <span class=\"pt-vb\">a new laptop</span>.",
-        "why": "단수 셀 수 있는 명사 앞에는 a/an을 꼭 써요."
+        "why": "셀 수 있는 명사의 단수형 앞에는 a/an을 꼭 써요."
       },
       {
         "x": "It takes <span class=\"pt-er\">a hour</span>.",
@@ -6697,20 +6697,20 @@ const PROTOTYPE = {
   },
   "72": {
     "timeline": "concept",
-    "summary": "학교·병원·침대 등은 '본래 목적'이면 the 없음, '건물·장소 자체'면 the를 써요.",
+    "summary": "학교·교회·침대 등은 '본래 목적'이면 the 없음, '건물·장소 자체'면 the를 써요.",
     "timeline_caption": "go to school(공부하러) vs go to the school(방문하러)의 차이예요.",
     "table": [
       {
         "row": "본래 목적",
         "pos": "go to <span class=\"pt-vb\">school</span>",
         "neg": "in <span class=\"pt-vb\">bed</span>",
-        "ask": "in <span class=\"pt-vb\">hospital</span>"
+        "ask": "at <span class=\"pt-vb\">church</span>"
       },
       {
         "row": "건물/방문",
         "pos": "go to <span class=\"pt-vb\">the school</span>",
         "neg": "on <span class=\"pt-vb\">the bed</span>",
-        "ask": "visit <span class=\"pt-vb\">the hospital</span>"
+        "ask": "go to <span class=\"pt-vb\">the hospital</span>"
       }
     ],
     "groups": [
@@ -6896,7 +6896,7 @@ const PROTOTYPE = {
       },
       {
         "row": "국적 표현",
-        "pos": "<span class=\"pt-vb\">the Koreans / Korean</span>",
+        "pos": "<span class=\"pt-vb\">the Koreans / Koreans</span>",
         "neg": "<span class=\"pt-vb\">the Japanese</span>",
         "ask": "그 나라 사람 전체"
       }
@@ -8184,7 +8184,7 @@ const PROTOTYPE = {
   },
   "87": {
     "timeline": "concept",
-    "summary": "두 개를 다는 both, 둘 다 아님은 neither, 둘 중 하나는 either예요.",
+    "summary": "'둘 다'는 both, '둘 다 아님'은 neither, 둘 중 하나는 either예요.",
     "timeline_caption": "neither와 either는 보통 단수 동사를 쓰지만 회화에선 복수도 종종 써요.",
     "table": [
       {
@@ -8311,7 +8311,7 @@ const PROTOTYPE = {
         "ex": [
           [
             "I read <span class=\"pt-vb\">every</span> page of the book.",
-            "책 모든 쪽을 다 읽었어."
+            "책의 모든 쪽을 다 읽었어."
           ],
           [
             "<span class=\"pt-vb\">All</span> the shops are closed.",
@@ -8965,8 +8965,8 @@ const PROTOTYPE = {
     ],
     "mistakes": [
       {
-        "x": "The friends <span class=\"pt-er\">most of them</span> came.",
-        "o": "The friends, <span class=\"pt-vb\">most of whom</span> came.",
+        "x": "She has many friends, most of <span class=\"pt-er\">them</span> live abroad.",
+        "o": "She has many friends, most of <span class=\"pt-vb\">whom</span> live abroad.",
         "why": "한 문장으로 이을 때는 대명사 them 대신 whom이에요."
       },
       {
@@ -9036,7 +9036,7 @@ const PROTOTYPE = {
       {
         "row": "수동 -ed",
         "pos": "the phone <span class=\"pt-vb\">made</span> in Korea",
-        "neg": "<span class=\"pt-er\">된 / </span>당한",
+        "neg": "~된 / ~당한",
         "ask": "과거분사"
       }
     ],
@@ -9780,7 +9780,7 @@ const PROTOTYPE = {
         "title": "1. -er vs more",
         "ex": [
           [
-            "Subway is <span class=\"pt-vb\">faster than</span> the bus.",
+            "The subway is <span class=\"pt-vb\">faster than</span> the bus.",
             "지하철이 버스보다 빨라."
           ],
           [
@@ -12431,9 +12431,9 @@ const PROTOTYPE = {
         "why": "'~을 잘하다'는 good at이에요."
       },
       {
-        "x": "I'm not very good <span class=\"pt-er\">in</span> cooking.",
-        "o": "I'm not very good <span class=\"pt-vb\">at</span> cooking.",
-        "why": "'~을 잘하다'는 good at"
+        "x": "I'm proud <span class=\"pt-er\">about</span> my son.",
+        "o": "I'm proud <span class=\"pt-vb\">of</span> my son.",
+        "why": "'~을 자랑스러워하다'는 proud of"
       }
     ],
     "quiz": [
@@ -13569,8 +13569,8 @@ const PROTOTYPE = {
         "title": "2. 미루기(put off) vs 취소(call off)",
         "ex": [
           [
-            "Don't <span class=\"pt-vb\">put off</span> your study.",
-            "공부 미루지 마."
+            "Don't <span class=\"pt-vb\">put off</span> your homework.",
+            "숙제 미루지 마."
           ],
           [
             "They <span class=\"pt-vb\">called off</span> the picnic.",
@@ -14647,7 +14647,7 @@ const EXTRA_QUIZ = {
       "q": "Where ___ you born?",
       "ko": "어디에서 태어났어?",
       "o": [
-        "have / been",
+        "have",
         "were",
         "are"
       ],
@@ -14762,7 +14762,7 @@ const EXTRA_QUIZ = {
   ],
   "12": [
     {
-      "q": "I haven't eaten ___ morning.",
+      "q": "I haven't eaten ___ this morning.",
       "ko": "아침부터 아무것도 못 먹었어.",
       "o": [
         "for",
@@ -14770,7 +14770,7 @@ const EXTRA_QUIZ = {
         "during"
       ],
       "a": 1,
-      "e": "morning은 시작 시점이므로 since."
+      "e": "this morning은 시작 시점이므로 since"
     },
     {
       "q": "They've been traveling ___ two weeks.",
@@ -14857,7 +14857,7 @@ const EXTRA_QUIZ = {
       "q": "I couldn't get in because I ___ my key.",
       "ko": "열쇠를 잊어버려서 못 들어갔어.",
       "o": [
-        "forgot",
+        "have forgotten",
         "had forgotten",
         "forget"
       ],
@@ -15029,8 +15029,8 @@ const EXTRA_QUIZ = {
       "e": "눈앞 근거로 곧 일어날 일 → are going to."
     },
     {
-      "q": "We ___ leave early, so we set the alarm.",
-      "ko": "일찍 출발할 계획이라 알람을 맞췄어.",
+      "q": "We ___ leave early tomorrow, so I've set an alarm.",
+      "ko": "내일 일찍 떠날 거라서 알람을 맞춰 뒀어.",
       "o": [
         "are going to",
         "were going to",
@@ -15570,7 +15570,7 @@ function todayKey(){
   const d = new Date();
   return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
 }
-const TITLES_KO = {"1": "현재진행형", "2": "단순현재", "3": "현재진행형 vs 단순현재 1", "4": "현재진행형 vs 단순현재 2 (상태동사)", "5": "단순과거", "6": "과거진행형", "7": "현재완료", "8": "현재완료 vs 단순과거 1", "9": "현재완료 진행형", "10": "현재완료 진행형 vs 단순형", "11": "How long have you ...? (기간 묻기)", "12": "for · since · When · How long", "13": "현재완료 vs 단순과거 2", "14": "과거완료", "15": "과거완료 진행형", "16": "have와 have got", "17": "used to (과거 습관)", "18": "미래를 나타내는 현재 시제", "19": "be going to (미래 계획·예측)", "20": "will 1 (즉석 결정·약속)", "21": "will 2 (추측·예상)", "22": "will vs be going to", "23": "미래진행형 · 미래완료형", "24": "when · if 시간·조건절", "25": "can · could · be able to", "26": "could와 could have p.p.", "27": "must · can't (추측)", "28": "may · might 1 (가능성)", "29": "may · might 2 (미래 가능성)", "30": "have to와 must (의무)", "31": "should (조언·충고)", "32": "가정법 현재 (suggest you do)", "33": "had better · It's time", "34": "would (상상·습관·정중한 표현)", "35": "요청 · 제안 · 허락 · 초대", "36": "조건문 (if I do / if I did)", "37": "가정법 과거 (if I knew · I wish)", "38": "가정법 과거완료 (if I had known)", "39": "wish (소망·후회)", "40": "수동태 1 (기본형)", "41": "수동태 2 (진행형·완료형·조동사)", "42": "수동태 3 (간접목적어·동명사)", "43": "It is said that · be supposed to", "44": "have/get something done (남에게 맡기기)", "45": "간접화법 1 (시제 일치)", "46": "간접화법 2 (명령·부탁 전달)", "47": "의문문 1 (기본 어순)", "48": "의문문 2 (간접의문문)", "49": "조동사 활용 (축약·동의)", "50": "부가의문문 (Tag Questions)", "51": "동명사 (-ing)", "52": "to부정사 (동사 + to)", "53": "동사 + 목적어 + to부정사", "54": "동명사 vs to부정사 1 (remember 등)", "55": "동명사 vs to부정사 2 (try · need 등)", "56": "동명사 vs to부정사 3 (like · would like)", "57": "prefer와 would rather", "58": "전치사 + 동명사 (-ing)", "59": "be/get used to + -ing", "60": "동사 + 전치사 + -ing", "61": "be worth · there's no point 등", "62": "목적 표현 (to · for · so that)", "63": "형용사 + to부정사", "64": "afraid to do · afraid of -ing", "65": "see somebody do / doing", "66": "-ing 분사구문", "67": "셀 수 있는 명사 · 셀 수 없는 명사 1", "68": "셀 수 있는 명사 · 셀 수 없는 명사 2", "69": "셀 수 있는 명사와 a/an · some", "70": "a/an과 the (정관사 기본)", "71": "the 1 (유일한 것·특정 대상)", "72": "the 2 (school · hospital 등)", "73": "the 3 (일반적인 대상 vs 특정 대상)", "74": "the 4 (the + 형용사 / 국적)", "75": "고유명사와 the 1", "76": "고유명사와 the 2", "77": "단수 · 복수 명사", "78": "복합명사 (a tennis ball 등)", "79": "소유격 ('s · of)", "80": "재귀대명사 (myself 등)", "81": "a friend of mine · on my own", "82": "there와 it (가주어·비인칭)", "83": "some과 any", "84": "no · none · any · nothing", "85": "much · many · little · few", "86": "all · every · whole · most", "87": "both · neither · either", "88": "all · every · whole 구별", "89": "each와 every", "90": "관계대명사 1 (who · that · which)", "91": "관계대명사 2 (목적격 생략)", "92": "관계대명사 3 (whose · whom · where)", "93": "관계절 1 (한정적 용법 vs 계속적 용법)", "94": "관계절 2 (쉼표 + which/who)", "95": "명사를 꾸미는 분사 (-ing / -ed)", "96": "-ing / -ed 감정 형용사", "97": "형용사 어순 (사실·의견)", "98": "형용사와 부사 1", "99": "형용사와 부사 2 (well · fast · hard)", "100": "so와 such", "101": "enough와 too", "102": "비교급 1 (-er · more)", "103": "비교급 2 (much better · any longer)", "104": "비교급 3 (as ... as · the same as)", "105": "최상급 (the longest · the most)", "106": "어순 1 (동사 + 목적어 · 장소 · 시간)", "107": "어순 2 (빈도부사 위치)", "108": "still · anymore · yet · already", "109": "even (심지어 · 강조)", "110": "although · though · despite", "111": "in case (~할 경우에 대비해)", "112": "unless · as long as · provided", "113": "as (시간·이유·방식)", "114": "like와 as", "115": "like · as if (마치 ~처럼)", "116": "for · during · while", "117": "by와 until (~까지)", "118": "전치사 at · on · in (시간)", "119": "on time · in time / at the end · in the end", "120": "전치사 in · at · on (장소 1)", "121": "전치사 in · at · on (장소 2)", "122": "전치사 in · at · on (장소 3)", "123": "to · at · in · into", "124": "in · on · at (그 밖의 쓰임)", "125": "by (수단·행위자·위치)", "126": "명사 + 전치사 (reason for 등)", "127": "형용사 + 전치사 1", "128": "형용사 + 전치사 2", "129": "동사 + 전치사 1 (to · at)", "130": "동사 + 전치사 2 (about · for · of · after)", "131": "동사 + 전치사 3 (about · of)", "132": "동사 + 전치사 4 (of · for · from · on)", "133": "동사 + 전치사 5 (in · into · with · to · on)", "134": "구동사 1 (기본 구조)", "135": "구동사 2 (in · out)", "136": "구동사 3 (out)", "137": "구동사 4 (on · off 1)", "138": "구동사 5 (on · off 2)", "139": "구동사 6 (up · down)", "140": "구동사 7 (up 1)", "141": "구동사 8 (up 2)", "142": "구동사 9 (away · back)"};
+const TITLES_KO = {"1": "현재진행형", "2": "단순현재", "3": "현재진행형 vs 단순현재 1", "4": "현재진행형 vs 단순현재 2 (상태동사)", "5": "단순과거", "6": "과거진행형", "7": "현재완료", "8": "현재완료 vs 단순과거 1", "9": "현재완료 진행형", "10": "현재완료 진행형 vs 단순형", "11": "How long have you ...? (기간 묻기)", "12": "for · since · When · How long", "13": "현재완료 vs 단순과거 2", "14": "과거완료", "15": "과거완료 진행형", "16": "have와 have got", "17": "used to (과거 습관)", "18": "미래를 나타내는 현재 시제", "19": "be going to (미래 계획·예측)", "20": "will 1 (즉석 결정·약속)", "21": "will 2 (추측·예상)", "22": "will vs be going to", "23": "미래진행형 · 미래완료형", "24": "when · if 시간·조건절", "25": "can · could · be able to", "26": "could와 could have p.p.", "27": "must · can't (추측)", "28": "may · might 1 (가능성)", "29": "may · might 2 (미래 가능성)", "30": "have to와 must (의무)", "31": "should (조언·충고)", "32": "가정법 현재 (suggest you do)", "33": "had better · It's time", "34": "would (상상·습관·정중한 표현)", "35": "요청 · 제안 · 허락 · 초대", "36": "조건문 (if I do / if I did)", "37": "가정법 과거 (if I knew · I wish)", "38": "가정법 과거완료 (if I had known)", "39": "wish (소망·후회)", "40": "수동태 1 (기본형)", "41": "수동태 2 (진행형·완료형·조동사)", "42": "수동태 3 (간접목적어·동명사)", "43": "It is said that · be supposed to", "44": "have/get something done (남에게 맡기기)", "45": "간접화법 1 (시제 일치)", "46": "간접화법 2 (명령·부탁 전달)", "47": "의문문 1 (기본 어순)", "48": "의문문 2 (간접의문문)", "49": "조동사 활용 (축약·동의)", "50": "부가의문문 (Tag Questions)", "51": "동명사 (-ing)", "52": "to부정사 (동사 + to)", "53": "동사 + 목적어 + to부정사", "54": "동명사 vs to부정사 1 (remember 등)", "55": "동명사 vs to부정사 2 (try · need 등)", "56": "동명사 vs to부정사 3 (like · would like)", "57": "prefer와 would rather", "58": "전치사 + 동명사 (-ing)", "59": "be/get used to + -ing", "60": "동사 + 전치사 + -ing", "61": "be worth · there's no point 등", "62": "목적 표현 (to · for · so that)", "63": "형용사 + to부정사", "64": "afraid to do · afraid of -ing", "65": "see somebody do / doing", "66": "-ing 분사구문", "67": "셀 수 있는 명사 · 셀 수 없는 명사 1", "68": "셀 수 있는 명사 · 셀 수 없는 명사 2", "69": "셀 수 있는 명사와 a/an · some", "70": "a/an과 the (정관사 기본)", "71": "the 1 (유일한 것·특정 대상)", "72": "the 2 (school · church 등)", "73": "the 3 (일반적인 대상 vs 특정 대상)", "74": "the 4 (the + 형용사 / 국적)", "75": "고유명사와 the 1", "76": "고유명사와 the 2", "77": "단수 · 복수 명사", "78": "복합명사 (a tennis ball 등)", "79": "소유격 ('s · of)", "80": "재귀대명사 (myself 등)", "81": "a friend of mine · on my own", "82": "there와 it (가주어·비인칭)", "83": "some과 any", "84": "no · none · any · nothing", "85": "much · many · little · few", "86": "all · every · whole · most", "87": "both · neither · either", "88": "all · every · whole 구별", "89": "each와 every", "90": "관계대명사 1 (who · that · which)", "91": "관계대명사 2 (목적격 생략)", "92": "관계대명사 3 (whose · whom · where)", "93": "관계절 1 (한정적 용법 vs 계속적 용법)", "94": "관계절 2 (쉼표 + which/who)", "95": "명사를 꾸미는 분사 (-ing / -ed)", "96": "-ing / -ed 감정 형용사", "97": "형용사 어순 (사실·의견)", "98": "형용사와 부사 1", "99": "형용사와 부사 2 (well · fast · hard)", "100": "so와 such", "101": "enough와 too", "102": "비교급 1 (-er · more)", "103": "비교급 2 (much better · any longer)", "104": "비교급 3 (as ... as · the same as)", "105": "최상급 (the longest · the most)", "106": "어순 1 (동사 + 목적어 · 장소 · 시간)", "107": "어순 2 (빈도부사 위치)", "108": "still · anymore · yet · already", "109": "even (심지어 · 강조)", "110": "although · though · despite", "111": "in case (~할 경우에 대비해)", "112": "unless · as long as · provided", "113": "as (시간·이유·방식)", "114": "like와 as", "115": "like · as if (마치 ~처럼)", "116": "for · during · while", "117": "by와 until (~까지)", "118": "전치사 at · on · in (시간)", "119": "on time · in time / at the end · in the end", "120": "전치사 in · at · on (장소 1)", "121": "전치사 in · at · on (장소 2)", "122": "전치사 in · at · on (장소 3)", "123": "to · at · in · into", "124": "in · on · at (그 밖의 쓰임)", "125": "by (수단·행위자·위치)", "126": "명사 + 전치사 (reason for 등)", "127": "형용사 + 전치사 1", "128": "형용사 + 전치사 2", "129": "동사 + 전치사 1 (to · at)", "130": "동사 + 전치사 2 (about · for · of · after)", "131": "동사 + 전치사 3 (about · of)", "132": "동사 + 전치사 4 (of · for · from · on)", "133": "동사 + 전치사 5 (in · into · with · to · on)", "134": "구동사 1 (기본 구조)", "135": "구동사 2 (in · out)", "136": "구동사 3 (out)", "137": "구동사 4 (on · off 1)", "138": "구동사 5 (on · off 2)", "139": "구동사 6 (up · down)", "140": "구동사 7 (up 1)", "141": "구동사 8 (up 2)", "142": "구동사 9 (away · back)"};
 function isSubRedundant(en, kr){
   const ec = String(en || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
   const kc = String(kr || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
@@ -15593,7 +15593,7 @@ const CLEAN_SUM = {
     ["단순과거(did)", "끝난 과거 사실·시점(yesterday, last year)이 있을 때 사용", "I broke my cup yesterday."]
   ],
   9: [
-    ["현재완료 진행(have been doing)", "계속 해 온 과정이나 지금 남은 흔적을 말할 때 사용", "Your eyes are red. Have you been crying?"]
+    ["현재완료 진행형(have been doing)", "계속 해 온 과정이나 지금 남은 흔적을 말할 때 사용", "Your eyes are red. Have you been crying?"]
   ],
   10: [
     ["진행형(have been doing)", "얼마나 오래 했는지 과정·지속 강조", "I've been reading this book all weekend."],
@@ -15614,7 +15614,7 @@ const CLEAN_SUM = {
     ["과거완료(had done)", "과거 시점보다 더 먼저 일어난 일을 말할 때 사용", "When I got there, the train had already left."]
   ],
   15: [
-    ["과거완료 진행(had been doing)", "과거의 어떤 시점까지 계속 이어진 일·원인 강조", "The ground was wet. It had been raining."]
+    ["과거완료 진행형(had been doing)", "과거의 어떤 시점까지 계속 이어진 일·원인 강조", "The ground was wet. It had been raining."]
   ],
   16: [
     ["have", "소유와 동작(식사 등)에 모두 사용, 미국 영어에서 더 흔함", "I have a quick question. / Do you have plans?"],
@@ -15625,7 +15625,7 @@ const CLEAN_SUM = {
     ["부정·의문", "didn't use to / Did you use to (d 빠짐 주의)", "I didn't use to like tea."]
   ],
   18: [
-    ["현재진행(I'm doing)", "이미 확정된 개인 약속·일정에 사용", "I'm flying to Jeju tomorrow."],
+    ["현재진행형(I'm doing)", "이미 확정된 개인 약속·일정에 사용", "I'm flying to Jeju tomorrow."],
     ["단순현재(leaves)", "기차·비행기 등 공식 시간표에 사용", "My flight leaves at 9:30."]
   ],
   19: [
@@ -16195,7 +16195,7 @@ v Is|s the water|c warm enough
 s We|v don't have|o enough time
 s It|v 's|c too expensive|at to buy
 s He|v 's|c too tired|at to drive
-s Subway|v is|c faster|a than the bus
+s The subway|v is|c faster|a than the bus
 s This seat|v is|c more comfortable
 s Today|v feels|c better|a than yesterday
 s The traffic|v is|c worse|a today
@@ -16339,7 +16339,7 @@ s Our plane|v took off|a on time
 s I|v got off|a at Gangnam Station
 a Please|v go on|a with your story
 s He|v kept on|og checking his phone
-v Don't put off|o your study
+v Don't put off|o your homework
 s They|v called off|o the picnic
 x Could|s you|v turn down|o the volume
 v Take|o a breath|k and|v calm down
@@ -16611,7 +16611,7 @@ const V2_PROTO = {
     ],
     [
      "Are you hungry? — No, I ___ lunch.",
-     [ "already had", "have already had", "have already"
+     [ "had already", "have already had", "have already"
      ],
      1,
      "현재와 연결된 이유 → have already had"
@@ -17493,11 +17493,11 @@ const V2_PROTO = {
      "have got 부정 → haven't/hasn't got"
     ],
     [
-     "Every morning I ___ a shower before work.",
+     "Every morning I ___ breakfast before work.",
      [ "have got", "have", "am got"
      ],
      1,
-     "동작 표현(have a shower) → got 불가"
+     "동작 표현(have breakfast) → got 불가"
     ],
     [
      "I ___ a headache last night.",
